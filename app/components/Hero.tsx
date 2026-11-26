@@ -111,7 +111,7 @@ export default function HeroSection() {
 
                         <motion.div variants={itemVariants} className="pt-2 md:pt-4">
                             <a
-                                href="https://school.nextorg.in/"
+                                href="https://myschool.nextorg.in/"
                                 className="cursor-pointer"
                                 target="_blank"
                                 rel="noopener noreferrer">
